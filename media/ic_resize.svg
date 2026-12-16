@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- DT DESIGN - Sửa kích thước: khối giãn đều từ tâm ra 2 phía -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect x="15.5" y="13" width="17" height="22" rx="1.5" style="fill:#4A4473;fill-opacity:0.18;stroke:#4A4473;stroke-width:2.6;stroke-linejoin:round;"/>
+  <line x1="24" y1="10" x2="24" y2="38" style="stroke:#4A4473;stroke-width:1.6;stroke-dasharray:2.5,2.5;"/>
+  <line x1="4.5" y1="24" x2="12" y2="24" style="stroke:#4A4473;stroke-width:2.6;stroke-linecap:round;"/>
+  <path d="M8.5,19.5L3.5,24l5,4.5" style="fill:none;stroke:#4A4473;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;"/>
+  <line x1="36" y1="24" x2="43.5" y2="24" style="stroke:#4A4473;stroke-width:2.6;stroke-linecap:round;"/>
+  <path d="M39.5,19.5l5,4.5l-5,4.5" style="fill:none;stroke:#4A4473;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;"/>
+</svg>
